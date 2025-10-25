@@ -1,0 +1,6 @@
+﻿# LLMs.txt – Large Language Model Access File
+# This file defines permissions for AI crawlers and LLMs
+
+
+User-agent: *
+Allow: /
